@@ -1,0 +1,10 @@
+# Ignore the virtual environment (thousands of files we don't need)
+venv/
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+
+# Ignore system files
+.DS_Store
